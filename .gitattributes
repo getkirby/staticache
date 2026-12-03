@@ -3,9 +3,11 @@
 .github/ export-ignore
 .gitignore export-ignore
 
+# development
+.editorconfig export-ignore
+composer.lock export-ignore
+
 # tests
 .php-cs-fixer.dist.php export-ignore
-phpmd.xml.dist export-ignore
 phpunit.xml.dist export-ignore
-psalm.xml.dist export-ignore
 tests/ export-ignore
