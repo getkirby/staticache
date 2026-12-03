@@ -259,7 +259,11 @@ class StatiCache extends FileCache
 			isset($this->options['headers']) === true &&
 			$this->options['headers'] === true
 		) {
-			$headers = static::headersFromResponse($value['response'], $cacheId['contentType'], $this->compressionConfig() !== []);
+			$headers = static::headersFromResponse(
+				response: $value['response'],
+				extension: $cacheId['contentType'],
+				vary: $this->compressionConfig() !== []
+			);
 			$result  = $headers . "\n\n" . $result;
 		}
 

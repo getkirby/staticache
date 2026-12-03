@@ -121,6 +121,8 @@ return [
 
 The rendered HTML files are stored in the `site/cache/example.com/pages/` folder just like with the native pages cache. The difference is that all paths within this folder match the URL structure of your site. The separate directories for each root URL ensure that links and references in your rendered HTML keep working even in a multi-domain setup.
 
+If your site runs on a non-standard port or in a subfolder, the folder name contains it as well (e.g. `example.com_8080` or `example.com_blog`). The server configuration examples below don't account for this, so either adapt the paths or set a fixed `prefix` (see below).
+
 If you are using a custom web server setup, you can override the cache root like so:
 
 ```php
